@@ -1,0 +1,27 @@
+# ---- Secrets / local env (KHÔNG commit) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets*.md
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ---- Playwright ----
+playwright-report/
+blob-report/
+test-results/
+playwright/.cache/
+/.auth/
+storageState.json
+
+# ---- OS / IDE ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
